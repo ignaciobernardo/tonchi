@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff">
+<title>Zapatos · Ranking</title>
+<link rel="preconnect" href="https://images.puma.com">
+<link rel="preconnect" href="https://media.falabella.com">
+<link rel="preconnect" href="https://images.asics.com">
+<link rel="preconnect" href="https://assets.adidas.com">
+<link rel="preconnect" href="https://i.pinimg.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&amp;display=swap">
+<link rel="stylesheet" href="../app.css?v=estrellas">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="wrap">
+<header>
+  <div><h1>Ranking</h1></div>
+  <nav aria-label="Secciones">
+    <a data-href="../index.html" href="../index.html">Colección</a>
+    <a data-href="index.html" href="index.html" aria-current="page">Ranking</a>
+    
+  </nav>
+</header>
+<main id="main">
+  <div class="filters"></div>
+  <section class="bloque datos" aria-label="Tu ranking">
+    <label>Nombre de tu ranking<input type="text" id="titulo" name="titulo" maxlength="60" autocomplete="off" placeholder="Mis favoritos para el verano…"></label>
+    <label>Comentarios<textarea id="general" name="general" maxlength="600" rows="2" autocomplete="off" placeholder="Lo que quieras decirme sobre este orden…"></textarea></label>
+  </section>
+  <div class="tools"><button id="undo" hidden>Deshacer</button><button id="reset" hidden>Restablecer ranking</button><button class="enviar" data-enviar>Enviar a Tonchi</button></div>
+  <ol id="rank" aria-label="Mi orden de preferencia"></ol>
+  <p class="sr" id="aviso" aria-live="polite"></p>
+  <section id="fuera" class="bloque" aria-labelledby="t-fuera" hidden>
+    <h2 id="t-fuera">Fuera del ranking</h2>
+    <ul id="excl"></ul>
+  </section>
+  <div class="empty" hidden><p>No hay pares con estos filtros.</p><button class="chip">Quitar filtros</button></div>
+  <section class="bloque" aria-labelledby="t-sug">
+    <h2 id="t-sug">¿Me recomiendas otra?</h2>
+    <ul id="sugeridas"></ul>
+    <button class="pill" id="abrir-sug" aria-expanded="false" aria-controls="form-sug">Sugerir otra zapatilla</button>
+    <form id="form-sug" hidden novalidate>
+      <label>Link<input type="url" name="link" placeholder="https://tienda.cl/zapatilla…" autocomplete="off" spellcheck="false"></label>
+      <label class="soltar"><input type="file" name="foto" accept="image/*" class="sr"><span id="soltar-texto">Arrastra una foto aquí o elígela desde tu equipo</span></label>
+      <label>Comentario (opcional)<input type="text" name="nota" maxlength="140" placeholder="Por qué te gustaría para mí…" autocomplete="off"></label>
+      <p class="error" id="error-sug" role="alert"></p>
+      <div class="acciones"><button class="pill dark" type="submit">Agregar sugerencia</button><button class="pill" type="button" id="cancelar-sug">Cancelar</button></div>
+    </form>
+  </section>
+  <div class="final"><button class="pill dark" data-enviar>Enviar a Tonchi</button></div>
+</main>
+<p class="foot">Arrastra desde ≡ o usa las flechas. ✕ saca un par del ranking. Todo se guarda solo en este navegador hasta que lo envíes. Con un filtro activo, reordenas los pares visibles y el resto conserva su puesto.</p>
+</div>
+<dialog id="envio" aria-labelledby="t-envio">
+  <h2 id="t-envio">Enviar a Tonchi</h2>
+  <p id="resumen"></p>
+  <label>Tu nombre<input type="text" id="nombre" name="nombre" maxlength="60" autocomplete="name" placeholder="Para saber de quién es…"></label>
+  <p id="estado-envio" aria-live="polite"></p>
+  <div class="acciones">
+    <button class="pill dark" id="mandar">Preparar PDF</button>
+    <a class="pill" id="bajar" hidden>Ver PDF</a>
+    <button class="pill" id="cerrar-envio">Cerrar</button>
+  </div>
+</dialog>
+<dialog id="detail"></dialog>
+<script src="../data.js"></script>
+<script src="../common.js"></script>
+<script src="../ranking.js"></script>
+<script src="../pdf.js"></script>
+<script src="../enviar.js"></script>
+</body>
+</html>
