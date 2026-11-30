@@ -2,7 +2,7 @@ const grid = $('#grid'), panel = $('#panel');
 
 // Los nodos se crean una vez; filtrar solo los muestra u oculta, así la transición los puede mover.
 grid.innerHTML = ZAPATOS.map((z, i) => `<li data-id="${z.id}" style="view-transition-name:z-${z.id}">
-  <div class="media" style="--n:${i}">
+  <div class="media" style="--n:${Math.min(i, 12)}">
     <button class="tile box" aria-label="${[z.n, z.price, ESTADOS[z.estado]].filter(Boolean).join(', ')}">
       <img src="${z.s[0]}" width="1000" height="1000" ${i < 6 ? 'fetchpriority="high"' : 'loading="lazy"'} alt="">
     </button>
