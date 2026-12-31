@@ -1,0 +1,17 @@
+export const FRASES = [
+  'El profesor explicó la diferencia entre la norma y el principio.', 'Mañana tengo que entregar el trabajo antes de las doce.', 'La clase empezó tarde, pero alcanzamos a ver toda la materia.',
+  'Me gusta estudiar en la biblioteca cuando hay poca gente.', 'El juez debe escuchar a las dos partes antes de decidir.', '¿Puedes mandarme los apuntes de la semana pasada?',
+  'La ley se publica en el diario oficial y desde ahí obliga a todos.', 'Ayer llovió todo el día y no salimos de la casa.', 'Un contrato es un acuerdo que crea obligaciones entre las partes.',
+  'Si termino temprano, voy a cocinar algo rico para la cena.', 'El tribunal rechazó el recurso porque llegó fuera de plazo.', 'Necesito ordenar mis ideas antes de escribir el ensayo.',
+  'La pregunta era difícil, así que pedí un ejemplo más simple.', 'Los derechos no son absolutos: también tienen límites.', 'Quedamos de juntarnos a las cuatro en la entrada del metro.',
+  'La tecnología avanza más rápido que las reglas que la ordenan.', 'Anota la idea central y después completa los detalles.', 'El perro del vecino ladra cada vez que pasa una bicicleta.',
+  'No entendí la última parte, ¿la podría repetir?', 'La prueba tiene tres preguntas y dura una hora y media.', 'Prefiero el café sin azúcar, aunque a veces le pongo leche.',
+  'La sentencia explica los hechos, el derecho y la decisión.', 'Hay que leer el texto completo antes de sacar conclusiones.', 'El tren salió justo a la hora y llegamos antes de lo previsto.',
+  'Para aprender algo nuevo conviene practicar un poco cada día.', 'La empresa tiene que avisar por escrito y con anticipación.', 'Guardé las fotos del viaje en una carpeta con la fecha.',
+  'El consejo aprobó la propuesta con dos votos en contra.', '¿Qué pasa si nadie responde dentro del plazo?', 'Cada grupo va a presentar su caso frente al curso.',
+  'La cordillera se ve mejor después de la lluvia.', 'El autor critica esa teoría, pero no propone una alternativa.', 'Compré pan, queso, tomates y una botella de jugo.',
+  'La regla general admite excepciones, y ahí está el problema.', 'Hoy vimos cómo se forma la voluntad en un acto jurídico.', 'Mi hermana toca el piano y yo intento seguirla con la guitarra.',
+  'El artículo quedó bien, solo falta revisar las citas.', 'Quien alega un hecho tiene que probarlo.', 'Dejé las llaves sobre la mesa y no me di cuenta.',
+  'La reunión se movió al jueves porque faltaba gente.', 'El silencio, en general, no equivale a una respuesta.', 'Subrayé demasiado y ahora no sé qué era lo importante.',
+  'El acceso a la justicia depende también del tiempo y del costo.', 'Vamos a hacer una pausa y seguimos en diez minutos.', 'Escribir sin mirar el teclado me deja escuchar mejor la clase.',
+];
