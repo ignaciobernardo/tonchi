@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tipeo</title><meta name="description" content="Aprende a tipear sin mirar el teclado, en español, con un dedo fijo por letra."><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='12' width='7' height='17' rx='3.5' fill='%232f5fd0'/><rect x='12.5' y='4' width='7' height='25' rx='3.5' fill='%231b2a5e'/><rect x='22' y='9' width='7' height='20' rx='3.5' fill='%23c46a00'/></svg>">
+<meta name="theme-color" content="#f3f5fa"><link rel="preload" href="fuentes/ubuntu-mono-400.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
+<body data-vista="mesa" data-lado="letras"><main>
+<header class="arriba">
+<nav aria-label="Secciones"><a href="#letras">Letras</a><a href="#hoy" id="ir-hoy">Hoy</a><a href="#errores">Errores</a><a href="#panel">Panel</a></nav>
+<p id="donde"></p>
+<div class="controles">
+<button type="button" id="atras" title="Empezar de nuevo este texto (Esc)" aria-label="Empezar de nuevo este texto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
+<button type="button" id="adelante" title="Saltar a otro texto (⌥ →)" aria-label="Saltar a otro texto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 14 5-5-5-5M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg></button>
+<button type="button" id="completa" title="Pantalla completa (⌥ F)" aria-label="Pantalla completa" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="abrir" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="cerrar" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg></button>
+<button type="button" id="terminar" class="accion suave" hidden>Terminar</button>
+</div>
+</header>
+<div class="mesa" id="mesa">
+<div class="fila" id="fila"></div>
+<div class="avance" aria-hidden="true"><i id="barra"></i></div>
+<div class="ventana"><div class="texto" id="texto"></div></div>
+<p class="pista" id="pista"></p>
+<div id="manos"></div>
+<div class="aparte" id="aparte" hidden></div>
+</div>
+<div id="hoja"></div>
+<aside class="panel" aria-label="Tus resultados">
+<div id="lado"></div>
+<div id="deletras">
+<section id="ronda"></section>
+<section id="ficha" class="ficha"></section>
+<footer><label>Tu meta <input id="meta" type="number" min="15" max="150" step="1" inputmode="numeric"> wpm</label></footer>
+</div>
+</aside>
+</main><div id="aviso" role="status" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script></body></html>
